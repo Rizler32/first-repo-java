@@ -1,9 +1,5 @@
 package org.example;
 
-import java.util.ArrayList;
-
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
         Giacomo[] internalList = new Giacomo[9];
@@ -35,7 +31,13 @@ public class Main {
 
         GiacomoLikedList list = new GiacomoLikedList(internalList[0]);
 
+        // print tests in the terminal
+        System.out.println("--- TEST SQUARED LIST ---");
         System.out.println("size: " + list.size());
         System.out.println("isSquared: " + list.isSquared());
+        System.out.println();
+
+        System.out.println("--- TEST PRIME GAPS ---");
+        PrimeGaps.printStats(100000);
     }
 }
